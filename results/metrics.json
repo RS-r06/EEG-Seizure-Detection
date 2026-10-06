@@ -1,0 +1,3184 @@
+{
+ "hours": 61.66916666666667,
+ "fa_budget_per_24h": 1.0,
+ "pre_onset_tolerance_s": 10.0,
+ "summary": {
+  "line_length": {
+   "pooled": {
+    "seizures": 31,
+    "detected": 4,
+    "sensitivity": 0.12903225806451613,
+    "sensitivity_ci": [
+     0.036301661979209046,
+     0.29833582900779726
+    ],
+    "false_alarms": 6,
+    "interictal_hours": 60.2975,
+    "fa_per_24h": 2.3881587130478046,
+    "fa_per_24h_ci": [
+     0.876412157780678,
+     5.19801611244991
+    ],
+    "median_latency_s": 38.5,
+    "median_latency_ci": [
+     13.0,
+     66.0
+    ],
+    "latencies": [
+     13.0,
+     40.0,
+     66.0,
+     37.0
+    ]
+   },
+   "patients": {
+    "chb01": {
+     "seizures": 7,
+     "detected": 0,
+     "sensitivity": 0.0,
+     "sensitivity_ci": [
+      0.0,
+      0.40961639722500337
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 10.386944444444445,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      8.523498645079131
+     ],
+     "median_latency_s": NaN,
+     "median_latency_ci": [
+      NaN,
+      NaN
+     ],
+     "latencies": []
+    },
+    "chb03": {
+     "seizures": 7,
+     "detected": 0,
+     "sensitivity": 0.0,
+     "sensitivity_ci": [
+      0.0,
+      0.40961639722500337
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 10.752222222222223,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      8.233935745464606
+     ],
+     "median_latency_s": NaN,
+     "median_latency_ci": [
+      NaN,
+      NaN
+     ],
+     "latencies": []
+    },
+    "chb05": {
+     "seizures": 5,
+     "detected": 4,
+     "sensitivity": 0.8,
+     "sensitivity_ci": [
+      0.2835820638819106,
+      0.9949492366205319
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 8.747777777777777,
+     "fa_per_24h": 2.743553918455481,
+     "fa_per_24h_ci": [
+      0.06946077130200201,
+      15.286104057446996
+     ],
+     "median_latency_s": 38.5,
+     "median_latency_ci": [
+      13.0,
+      66.0
+     ],
+     "latencies": [
+      13.0,
+      40.0,
+      66.0,
+      37.0
+     ]
+    },
+    "chb08": {
+     "seizures": 5,
+     "detected": 0,
+     "sensitivity": 0.0,
+     "sensitivity_ci": [
+      0.0,
+      0.5218237501049814
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 8.6475,
+     "fa_per_24h": 2.7753686036426712,
+     "fa_per_24h_ci": [
+      0.07026624939265191,
+      15.463364137905005
+     ],
+     "median_latency_s": NaN,
+     "median_latency_ci": [
+      NaN,
+      NaN
+     ],
+     "latencies": []
+    },
+    "chb10": {
+     "seizures": 7,
+     "detected": 0,
+     "sensitivity": 0.0,
+     "sensitivity_ci": [
+      0.0,
+      0.40961639722500337
+     ],
+     "false_alarms": 4,
+     "interictal_hours": 21.763055555555557,
+     "fa_per_24h": 4.411145289545228,
+     "fa_per_24h_ci": [
+      1.2018886272775535,
+      11.294283910741688
+     ],
+     "median_latency_s": NaN,
+     "median_latency_ci": [
+      NaN,
+      NaN
+     ],
+     "latencies": []
+    }
+   },
+   "window_auc": 0.8939497781769822,
+   "window_auc_ci": [
+    0.8454274864311386,
+    0.9380987333882044
+   ],
+   "surrogate": {
+    "sensitivity": 0.12903225806451613,
+    "chance_mean": 0.008483870967741936,
+    "chance_95th": 0.03225806451612903,
+    "p_value": 0.000999000999000999
+   }
+  },
+  "logistic": {
+   "pooled": {
+    "seizures": 31,
+    "detected": 29,
+    "sensitivity": 0.9354838709677419,
+    "sensitivity_ci": [
+     0.7857838428365977,
+     0.9920890165381453
+    ],
+    "false_alarms": 5,
+    "interictal_hours": 60.2975,
+    "fa_per_24h": 1.9901322608731706,
+    "fa_per_24h_ci": [
+     0.6461905280126391,
+     4.644304820328275
+    ],
+    "median_latency_s": 6.0,
+    "median_latency_ci": [
+     5.0,
+     7.0
+    ],
+    "latencies": [
+     7.0,
+     3.0,
+     4.0,
+     0.0,
+     5.0,
+     12.0,
+     7.0,
+     4.0,
+     7.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     6.0,
+     4.0,
+     11.0,
+     8.0,
+     7.0,
+     0.0,
+     5.0,
+     9.0,
+     45.0,
+     6.0,
+     16.0,
+     5.0,
+     5.0,
+     13.0,
+     14.0,
+     12.0
+    ]
+   },
+   "patients": {
+    "chb01": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 10.386944444444445,
+     "fa_per_24h": 2.3105928917177008,
+     "fa_per_24h_ci": [
+      0.05849914716237389,
+      12.873799614289325
+     ],
+     "median_latency_s": 5.0,
+     "median_latency_ci": [
+      3.0,
+      7.0
+     ],
+     "latencies": [
+      7.0,
+      3.0,
+      4.0,
+      0.0,
+      5.0,
+      12.0,
+      7.0
+     ]
+    },
+    "chb03": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 10.752222222222223,
+     "fa_per_24h": 2.2320967241913814,
+     "fa_per_24h_ci": [
+      0.05651179626543988,
+      12.436446961277275
+     ],
+     "median_latency_s": 5.0,
+     "median_latency_ci": [
+      5.0,
+      6.0
+     ],
+     "latencies": [
+      4.0,
+      7.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      6.0
+     ]
+    },
+    "chb05": {
+     "seizures": 5,
+     "detected": 5,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.47817624989501856,
+      1.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 8.747777777777777,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      10.120639681044203
+     ],
+     "median_latency_s": 7.0,
+     "median_latency_ci": [
+      0.0,
+      11.0
+     ],
+     "latencies": [
+      4.0,
+      11.0,
+      8.0,
+      7.0,
+      0.0
+     ]
+    },
+    "chb08": {
+     "seizures": 5,
+     "detected": 3,
+     "sensitivity": 0.6,
+     "sensitivity_ci": [
+      0.14663279963467318,
+      0.9472550494736831
+     ],
+     "false_alarms": 2,
+     "interictal_hours": 8.6475,
+     "fa_per_24h": 5.5507372072853425,
+     "fa_per_24h_ci": [
+      0.6722200271818631,
+      20.051171324125473
+     ],
+     "median_latency_s": 9.0,
+     "median_latency_ci": [
+      5.0,
+      45.0
+     ],
+     "latencies": [
+      5.0,
+      9.0,
+      45.0
+     ]
+    },
+    "chb10": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 21.763055555555557,
+     "fa_per_24h": 1.102786322386307,
+     "fa_per_24h_ci": [
+      0.027920132357877735,
+      6.14433212474148
+     ],
+     "median_latency_s": 12.0,
+     "median_latency_ci": [
+      5.0,
+      14.0
+     ],
+     "latencies": [
+      6.0,
+      16.0,
+      5.0,
+      5.0,
+      13.0,
+      14.0,
+      12.0
+     ]
+    }
+   },
+   "window_auc": 0.997378597289495,
+   "window_auc_ci": [
+    0.9955483791838349,
+    0.9988977716693854
+   ],
+   "surrogate": {
+    "sensitivity": 0.9354838709677419,
+    "chance_mean": 0.02980645161290322,
+    "chance_95th": 0.0967741935483871,
+    "p_value": 0.000999000999000999
+   }
+  },
+  "boosted_trees": {
+   "pooled": {
+    "seizures": 31,
+    "detected": 31,
+    "sensitivity": 1.0,
+    "sensitivity_ci": [
+     0.8878112530776301,
+     1.0
+    ],
+    "false_alarms": 2,
+    "interictal_hours": 60.2975,
+    "fa_per_24h": 0.7960529043492682,
+    "fa_per_24h_ci": [
+     0.09640569982263215,
+     2.875616800454
+    ],
+    "median_latency_s": 5.0,
+    "median_latency_ci": [
+     4.0,
+     6.0
+    ],
+    "latencies": [
+     9.0,
+     5.0,
+     16.0,
+     0.0,
+     6.0,
+     10.0,
+     8.0,
+     5.0,
+     13.0,
+     5.0,
+     5.0,
+     4.0,
+     4.0,
+     4.0,
+     9.0,
+     2.0,
+     8.0,
+     5.0,
+     2.0,
+     5.0,
+     9.0,
+     11.0,
+     4.0,
+     11.0,
+     3.0,
+     3.0,
+     0.0,
+     3.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   },
+   "patients": {
+    "chb01": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 10.386944444444445,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      8.523498645079131
+     ],
+     "median_latency_s": 8.0,
+     "median_latency_ci": [
+      5.0,
+      10.0
+     ],
+     "latencies": [
+      9.0,
+      5.0,
+      16.0,
+      0.0,
+      6.0,
+      10.0,
+      8.0
+     ]
+    },
+    "chb03": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 10.752222222222223,
+     "fa_per_24h": 2.2320967241913814,
+     "fa_per_24h_ci": [
+      0.05651179626543988,
+      12.436446961277275
+     ],
+     "median_latency_s": 5.0,
+     "median_latency_ci": [
+      4.0,
+      5.0
+     ],
+     "latencies": [
+      5.0,
+      13.0,
+      5.0,
+      5.0,
+      4.0,
+      4.0,
+      4.0
+     ]
+    },
+    "chb05": {
+     "seizures": 5,
+     "detected": 5,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.47817624989501856,
+      1.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 8.747777777777777,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      10.120639681044203
+     ],
+     "median_latency_s": 5.0,
+     "median_latency_ci": [
+      2.0,
+      9.0
+     ],
+     "latencies": [
+      9.0,
+      2.0,
+      8.0,
+      5.0,
+      2.0
+     ]
+    },
+    "chb08": {
+     "seizures": 5,
+     "detected": 5,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.47817624989501856,
+      1.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 8.6475,
+     "fa_per_24h": 0.0,
+     "fa_per_24h_ci": [
+      0.0,
+      10.238000219570331
+     ],
+     "median_latency_s": 9.0,
+     "median_latency_ci": [
+      4.0,
+      11.0
+     ],
+     "latencies": [
+      5.0,
+      9.0,
+      11.0,
+      4.0,
+      11.0
+     ]
+    },
+    "chb10": {
+     "seizures": 7,
+     "detected": 7,
+     "sensitivity": 1.0,
+     "sensitivity_ci": [
+      0.5903836027749967,
+      1.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 21.763055555555557,
+     "fa_per_24h": 1.102786322386307,
+     "fa_per_24h_ci": [
+      0.027920132357877735,
+      6.14433212474148
+     ],
+     "median_latency_s": 3.0,
+     "median_latency_ci": [
+      2.0,
+      3.0
+     ],
+     "latencies": [
+      3.0,
+      3.0,
+      0.0,
+      3.0,
+      3.0,
+      3.0,
+      2.0
+     ]
+    }
+   },
+   "window_auc": 0.9974300890931325,
+   "window_auc_ci": [
+    0.9958014956764133,
+    0.998816950235833
+   ],
+   "surrogate": {
+    "sensitivity": 1.0,
+    "chance_mean": 0.03374193548387096,
+    "chance_95th": 0.0967741935483871,
+    "p_value": 0.000999000999000999
+   }
+  }
+ },
+ "comparisons": {
+  "boosted_trees_vs_logistic": {
+   "caught_only_by_first": 2,
+   "caught_only_by_second": 0,
+   "sensitivity_p": 0.5,
+   "false_alarms": [
+    2,
+    5
+   ],
+   "false_alarm_p": 0.453125,
+   "sensitivity_p_holm": 0.90625,
+   "false_alarm_p_holm": 0.90625
+  },
+  "boosted_trees_vs_line_length": {
+   "caught_only_by_first": 27,
+   "caught_only_by_second": 0,
+   "sensitivity_p": 1.4901161193847656e-08,
+   "false_alarms": [
+    2,
+    6
+   ],
+   "false_alarm_p": 0.2890625,
+   "sensitivity_p_holm": 5.960464477539063e-08,
+   "false_alarm_p_holm": 0.8671875
+  }
+ },
+ "per_record": {
+  "line_length": {
+   "chb01": [
+    {
+     "file": "chb01_03.edf",
+     "seizures": [
+      [
+       2996,
+       3036
+      ]
+     ],
+     "threshold": 7.709994697570801,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_04.edf",
+     "seizures": [
+      [
+       1467,
+       1494
+      ]
+     ],
+     "threshold": 7.709994697570801,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9730555555555556
+    },
+    {
+     "file": "chb01_09.edf",
+     "seizures": [],
+     "threshold": 7.490359497070313,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_10.edf",
+     "seizures": [],
+     "threshold": 7.440177059173584,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_15.edf",
+     "seizures": [
+      [
+       1732,
+       1772
+      ]
+     ],
+     "threshold": 7.440177059173584,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_16.edf",
+     "seizures": [
+      [
+       1015,
+       1066
+      ]
+     ],
+     "threshold": 7.414864730834961,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9663888888888889
+    },
+    {
+     "file": "chb01_18.edf",
+     "seizures": [
+      [
+       1720,
+       1810
+      ]
+     ],
+     "threshold": 7.6495672225952145,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9555555555555556
+    },
+    {
+     "file": "chb01_21.edf",
+     "seizures": [
+      [
+       327,
+       420
+      ]
+     ],
+     "threshold": 7.6495672225952145,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9547222222222222
+    },
+    {
+     "file": "chb01_26.edf",
+     "seizures": [
+      [
+       1862,
+       1963
+      ]
+     ],
+     "threshold": 7.672915649414063,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.5983333333333334
+    },
+    {
+     "file": "chb01_29.edf",
+     "seizures": [],
+     "threshold": 10.549720191955567,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_42.edf",
+     "seizures": [],
+     "threshold": 14.692842483520508,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb03": [
+    {
+     "file": "chb03_01.edf",
+     "seizures": [
+      [
+       362,
+       414
+      ]
+     ],
+     "threshold": 7.38635835647583,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_02.edf",
+     "seizures": [
+      [
+       731,
+       796
+      ]
+     ],
+     "threshold": 7.38635835647583,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9625
+    },
+    {
+     "file": "chb03_03.edf",
+     "seizures": [
+      [
+       432,
+       501
+      ]
+     ],
+     "threshold": 7.345088768005371,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9613888888888888
+    },
+    {
+     "file": "chb03_04.edf",
+     "seizures": [
+      [
+       2162,
+       2214
+      ]
+     ],
+     "threshold": 7.212078952789307,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_12.edf",
+     "seizures": [],
+     "threshold": 7.212078952789307,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_22.edf",
+     "seizures": [],
+     "threshold": 7.403016185760498,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_24.edf",
+     "seizures": [],
+     "threshold": 7.183359527587891,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_33.edf",
+     "seizures": [],
+     "threshold": 7.183359527587891,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_34.edf",
+     "seizures": [
+      [
+       1982,
+       2029
+      ]
+     ],
+     "threshold": 7.909131813049316,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9675
+    },
+    {
+     "file": "chb03_35.edf",
+     "seizures": [
+      [
+       2592,
+       2656
+      ]
+     ],
+     "threshold": 7.852154350280761,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9627777777777777
+    },
+    {
+     "file": "chb03_36.edf",
+     "seizures": [
+      [
+       1725,
+       1778
+      ]
+     ],
+     "threshold": 7.816353225708008,
+     "alarms": [
+      1814.0
+     ],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9658333333333333
+    }
+   ],
+   "chb05": [
+    {
+     "file": "chb05_06.edf",
+     "seizures": [
+      [
+       417,
+       532
+      ]
+     ],
+     "threshold": 7.634814543644321,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9486111111111111
+    },
+    {
+     "file": "chb05_13.edf",
+     "seizures": [
+      [
+       1086,
+       1196
+      ]
+     ],
+     "threshold": 7.841095394083531,
+     "alarms": [
+      1099.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      13.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.95
+    },
+    {
+     "file": "chb05_16.edf",
+     "seizures": [
+      [
+       2317,
+       2413
+      ]
+     ],
+     "threshold": 7.9919141059735095,
+     "alarms": [
+      2357.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      40.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9538888888888889
+    },
+    {
+     "file": "chb05_17.edf",
+     "seizures": [
+      [
+       2451,
+       2571
+      ]
+     ],
+     "threshold": 7.747252468600334,
+     "alarms": [
+      2517.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      66.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9472222222222222
+    },
+    {
+     "file": "chb05_20.edf",
+     "seizures": [],
+     "threshold": 6.469369023811059,
+     "alarms": [
+      346.0
+     ],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 1,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_22.edf",
+     "seizures": [
+      [
+       2348,
+       2465
+      ]
+     ],
+     "threshold": 7.646284510188276,
+     "alarms": [
+      2385.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      37.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9480555555555555
+    },
+    {
+     "file": "chb05_32.edf",
+     "seizures": [],
+     "threshold": 7.518423317172455,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_34.edf",
+     "seizures": [],
+     "threshold": 7.695501086480649,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_37.edf",
+     "seizures": [],
+     "threshold": 7.678192896125326,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb08": [
+    {
+     "file": "chb08_02.edf",
+     "seizures": [
+      [
+       2670,
+       2841
+      ]
+     ],
+     "threshold": 13.22049388885498,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9330555555555555
+    },
+    {
+     "file": "chb08_03.edf",
+     "seizures": [],
+     "threshold": 11.474735641479493,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_04.edf",
+     "seizures": [],
+     "threshold": 12.099023818969727,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_05.edf",
+     "seizures": [
+      [
+       2856,
+       3046
+      ]
+     ],
+     "threshold": 7.365670490264892,
+     "alarms": [
+      3252.0
+     ],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 0.9277777777777778
+    },
+    {
+     "file": "chb08_11.edf",
+     "seizures": [
+      [
+       2988,
+       3122
+      ]
+     ],
+     "threshold": 14.853635597229005,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9433333333333334
+    },
+    {
+     "file": "chb08_13.edf",
+     "seizures": [
+      [
+       2417,
+       2577
+      ]
+     ],
+     "threshold": 13.732599449157714,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9361111111111111
+    },
+    {
+     "file": "chb08_19.edf",
+     "seizures": [],
+     "threshold": 13.174301147460938,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_21.edf",
+     "seizures": [
+      [
+       2083,
+       2347
+      ]
+     ],
+     "threshold": 13.174301147460938,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9072222222222223
+    },
+    {
+     "file": "chb08_23.edf",
+     "seizures": [],
+     "threshold": 12.9013822555542,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb10": [
+    {
+     "file": "chb10_01.edf",
+     "seizures": [],
+     "threshold": 13.452655601501466,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0055555555555555
+    },
+    {
+     "file": "chb10_04.edf",
+     "seizures": [],
+     "threshold": 13.507443618774413,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_12.edf",
+     "seizures": [
+      [
+       6313,
+       6348
+      ]
+     ],
+     "threshold": 13.507443618774413,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9708333333333334
+    },
+    {
+     "file": "chb10_14.edf",
+     "seizures": [],
+     "threshold": 13.051639747619628,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_19.edf",
+     "seizures": [],
+     "threshold": 13.875483894348145,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_20.edf",
+     "seizures": [
+      [
+       6888,
+       6958
+      ]
+     ],
+     "threshold": 11.728225135803223,
+     "alarms": [
+      3701.0,
+      3787.0,
+      3869.0,
+      4368.0
+     ],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 4,
+     "interictal_hours": 1.9644444444444444
+    },
+    {
+     "file": "chb10_27.edf",
+     "seizures": [
+      [
+       2382,
+       2447
+      ]
+     ],
+     "threshold": 14.983045959472657,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9675
+    },
+    {
+     "file": "chb10_30.edf",
+     "seizures": [
+      [
+       3021,
+       3079
+      ]
+     ],
+     "threshold": 15.400242042541503,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9680555555555554
+    },
+    {
+     "file": "chb10_31.edf",
+     "seizures": [
+      [
+       3801,
+       3877
+      ]
+     ],
+     "threshold": 15.46233959197998,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9652777777777777
+    },
+    {
+     "file": "chb10_38.edf",
+     "seizures": [
+      [
+       4618,
+       4707
+      ]
+     ],
+     "threshold": 15.46233959197998,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9558333333333333
+    },
+    {
+     "file": "chb10_89.edf",
+     "seizures": [
+      [
+       1383,
+       1437
+      ]
+     ],
+     "threshold": 13.507357406616212,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9655555555555555
+    }
+   ]
+  },
+  "logistic": {
+   "chb01": [
+    {
+     "file": "chb01_03.edf",
+     "seizures": [
+      [
+       2996,
+       3036
+      ]
+     ],
+     "threshold": 0.796672711974491,
+     "alarms": [
+      3003.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      7.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_04.edf",
+     "seizures": [
+      [
+       1467,
+       1494
+      ]
+     ],
+     "threshold": 0.8371323701753064,
+     "alarms": [
+      1470.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9730555555555556
+    },
+    {
+     "file": "chb01_09.edf",
+     "seizures": [],
+     "threshold": 0.7757889305336748,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_10.edf",
+     "seizures": [],
+     "threshold": 0.812782618110224,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_15.edf",
+     "seizures": [
+      [
+       1732,
+       1772
+      ]
+     ],
+     "threshold": 0.8007836634850712,
+     "alarms": [
+      1736.0,
+      1798.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_16.edf",
+     "seizures": [
+      [
+       1015,
+       1066
+      ]
+     ],
+     "threshold": 0.7847136299188169,
+     "alarms": [
+      870.0,
+      1015.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      0.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 0.9663888888888889
+    },
+    {
+     "file": "chb01_18.edf",
+     "seizures": [
+      [
+       1720,
+       1810
+      ]
+     ],
+     "threshold": 0.9129086353773154,
+     "alarms": [
+      1725.0,
+      1792.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9555555555555556
+    },
+    {
+     "file": "chb01_21.edf",
+     "seizures": [
+      [
+       327,
+       420
+      ]
+     ],
+     "threshold": 0.9258073633483246,
+     "alarms": [
+      339.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      12.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9547222222222222
+    },
+    {
+     "file": "chb01_26.edf",
+     "seizures": [
+      [
+       1862,
+       1963
+      ]
+     ],
+     "threshold": 0.8579107427882596,
+     "alarms": [
+      1869.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      7.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.5983333333333334
+    },
+    {
+     "file": "chb01_29.edf",
+     "seizures": [],
+     "threshold": 0.9616799350845592,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_42.edf",
+     "seizures": [],
+     "threshold": 0.954655466317561,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb03": [
+    {
+     "file": "chb03_01.edf",
+     "seizures": [
+      [
+       362,
+       414
+      ]
+     ],
+     "threshold": 0.7785471318097867,
+     "alarms": [
+      366.0,
+      813.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_02.edf",
+     "seizures": [
+      [
+       731,
+       796
+      ]
+     ],
+     "threshold": 0.9671923668398066,
+     "alarms": [
+      738.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      7.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9625
+    },
+    {
+     "file": "chb03_03.edf",
+     "seizures": [
+      [
+       432,
+       501
+      ]
+     ],
+     "threshold": 0.8996683463418621,
+     "alarms": [
+      437.0,
+      498.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9613888888888888
+    },
+    {
+     "file": "chb03_04.edf",
+     "seizures": [
+      [
+       2162,
+       2214
+      ]
+     ],
+     "threshold": 0.8450761840627501,
+     "alarms": [
+      2167.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_12.edf",
+     "seizures": [],
+     "threshold": 0.8587254322924917,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_22.edf",
+     "seizures": [],
+     "threshold": 0.8692741990394687,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_24.edf",
+     "seizures": [],
+     "threshold": 0.8014123740499494,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_33.edf",
+     "seizures": [],
+     "threshold": 0.815112512207482,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_34.edf",
+     "seizures": [
+      [
+       1982,
+       2029
+      ]
+     ],
+     "threshold": 0.9404133954702263,
+     "alarms": [
+      1987.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9675
+    },
+    {
+     "file": "chb03_35.edf",
+     "seizures": [
+      [
+       2592,
+       2656
+      ]
+     ],
+     "threshold": 0.8749509633507638,
+     "alarms": [
+      2597.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9627777777777777
+    },
+    {
+     "file": "chb03_36.edf",
+     "seizures": [
+      [
+       1725,
+       1778
+      ]
+     ],
+     "threshold": 0.8771324172943591,
+     "alarms": [
+      1731.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      6.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9658333333333333
+    }
+   ],
+   "chb05": [
+    {
+     "file": "chb05_06.edf",
+     "seizures": [
+      [
+       417,
+       532
+      ]
+     ],
+     "threshold": 0.5925019343155145,
+     "alarms": [
+      421.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9486111111111111
+    },
+    {
+     "file": "chb05_13.edf",
+     "seizures": [
+      [
+       1086,
+       1196
+      ]
+     ],
+     "threshold": 0.9751802986629484,
+     "alarms": [
+      1097.0,
+      1188.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      11.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.95
+    },
+    {
+     "file": "chb05_16.edf",
+     "seizures": [
+      [
+       2317,
+       2413
+      ]
+     ],
+     "threshold": 0.5992209286183315,
+     "alarms": [
+      2325.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      8.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9538888888888889
+    },
+    {
+     "file": "chb05_17.edf",
+     "seizures": [
+      [
+       2451,
+       2571
+      ]
+     ],
+     "threshold": 0.7967694305805992,
+     "alarms": [
+      2458.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      7.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9472222222222222
+    },
+    {
+     "file": "chb05_20.edf",
+     "seizures": [],
+     "threshold": 0.9950826503720147,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_22.edf",
+     "seizures": [
+      [
+       2348,
+       2465
+      ]
+     ],
+     "threshold": 0.9608829596711634,
+     "alarms": [
+      2348.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      0.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9480555555555555
+    },
+    {
+     "file": "chb05_32.edf",
+     "seizures": [],
+     "threshold": 0.6052036176720343,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_34.edf",
+     "seizures": [],
+     "threshold": 0.6435466250400456,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_37.edf",
+     "seizures": [],
+     "threshold": 0.6550055911904331,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb08": [
+    {
+     "file": "chb08_02.edf",
+     "seizures": [
+      [
+       2670,
+       2841
+      ]
+     ],
+     "threshold": 0.9709475940525234,
+     "alarms": [
+      592.0,
+      2675.0,
+      2736.0,
+      2831.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 0.9330555555555555
+    },
+    {
+     "file": "chb08_03.edf",
+     "seizures": [],
+     "threshold": 0.9860857400133302,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_04.edf",
+     "seizures": [],
+     "threshold": 0.9850272715387696,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_05.edf",
+     "seizures": [
+      [
+       2856,
+       3046
+      ]
+     ],
+     "threshold": 0.9940141741943568,
+     "alarms": [
+      2865.0,
+      2941.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      9.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9277777777777778
+    },
+    {
+     "file": "chb08_11.edf",
+     "seizures": [
+      [
+       2988,
+       3122
+      ]
+     ],
+     "threshold": 0.9999227916506398,
+     "alarms": [
+      3033.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      45.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9433333333333334
+    },
+    {
+     "file": "chb08_13.edf",
+     "seizures": [
+      [
+       2417,
+       2577
+      ]
+     ],
+     "threshold": 1.0,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9361111111111111
+    },
+    {
+     "file": "chb08_19.edf",
+     "seizures": [],
+     "threshold": 1.0,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_21.edf",
+     "seizures": [
+      [
+       2083,
+       2347
+      ]
+     ],
+     "threshold": 1.0,
+     "alarms": [],
+     "detected": [
+      false
+     ],
+     "latencies": [
+      NaN
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9072222222222223
+    },
+    {
+     "file": "chb08_23.edf",
+     "seizures": [],
+     "threshold": 0.981128823344654,
+     "alarms": [
+      1012.0
+     ],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 1,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb10": [
+    {
+     "file": "chb10_01.edf",
+     "seizures": [],
+     "threshold": 0.9972439134513553,
+     "alarms": [
+      2.0
+     ],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 1,
+     "interictal_hours": 2.0055555555555555
+    },
+    {
+     "file": "chb10_04.edf",
+     "seizures": [],
+     "threshold": 0.9999999817620184,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_12.edf",
+     "seizures": [
+      [
+       6313,
+       6348
+      ]
+     ],
+     "threshold": 0.9910164091954059,
+     "alarms": [
+      6319.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      6.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9708333333333334
+    },
+    {
+     "file": "chb10_14.edf",
+     "seizures": [],
+     "threshold": 0.9999837502515809,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_19.edf",
+     "seizures": [],
+     "threshold": 0.9999834958233265,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_20.edf",
+     "seizures": [
+      [
+       6888,
+       6958
+      ]
+     ],
+     "threshold": 0.9999998134647384,
+     "alarms": [
+      6904.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      16.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9644444444444444
+    },
+    {
+     "file": "chb10_27.edf",
+     "seizures": [
+      [
+       2382,
+       2447
+      ]
+     ],
+     "threshold": 0.9983620833212152,
+     "alarms": [
+      2387.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9675
+    },
+    {
+     "file": "chb10_30.edf",
+     "seizures": [
+      [
+       3021,
+       3079
+      ]
+     ],
+     "threshold": 0.8000170166798432,
+     "alarms": [
+      3026.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9680555555555554
+    },
+    {
+     "file": "chb10_31.edf",
+     "seizures": [
+      [
+       3801,
+       3877
+      ]
+     ],
+     "threshold": 0.9999735091783424,
+     "alarms": [
+      3814.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      13.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9652777777777777
+    },
+    {
+     "file": "chb10_38.edf",
+     "seizures": [
+      [
+       4618,
+       4707
+      ]
+     ],
+     "threshold": 0.9999263785099185,
+     "alarms": [
+      4632.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      14.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9558333333333333
+    },
+    {
+     "file": "chb10_89.edf",
+     "seizures": [
+      [
+       1383,
+       1437
+      ]
+     ],
+     "threshold": 0.9999622360771973,
+     "alarms": [
+      1395.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      12.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9655555555555555
+    }
+   ]
+  },
+  "boosted_trees": {
+   "chb01": [
+    {
+     "file": "chb01_03.edf",
+     "seizures": [
+      [
+       2996,
+       3036
+      ]
+     ],
+     "threshold": 0.6814537057293393,
+     "alarms": [
+      3005.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      9.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_04.edf",
+     "seizures": [
+      [
+       1467,
+       1494
+      ]
+     ],
+     "threshold": 0.7396706019948972,
+     "alarms": [
+      1472.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9730555555555556
+    },
+    {
+     "file": "chb01_09.edf",
+     "seizures": [],
+     "threshold": 0.7273126562660283,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_10.edf",
+     "seizures": [],
+     "threshold": 0.7192554831256208,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_15.edf",
+     "seizures": [
+      [
+       1732,
+       1772
+      ]
+     ],
+     "threshold": 0.9639124146704582,
+     "alarms": [
+      1748.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      16.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9694444444444444
+    },
+    {
+     "file": "chb01_16.edf",
+     "seizures": [
+      [
+       1015,
+       1066
+      ]
+     ],
+     "threshold": 0.5266145909132451,
+     "alarms": [
+      1009.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      0.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9663888888888889
+    },
+    {
+     "file": "chb01_18.edf",
+     "seizures": [
+      [
+       1720,
+       1810
+      ]
+     ],
+     "threshold": 0.7817901258366701,
+     "alarms": [
+      1726.0,
+      1790.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      6.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9555555555555556
+    },
+    {
+     "file": "chb01_21.edf",
+     "seizures": [
+      [
+       327,
+       420
+      ]
+     ],
+     "threshold": 0.8291749532771657,
+     "alarms": [
+      337.0,
+      414.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      10.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9547222222222222
+    },
+    {
+     "file": "chb01_26.edf",
+     "seizures": [
+      [
+       1862,
+       1963
+      ]
+     ],
+     "threshold": 0.7037546127819523,
+     "alarms": [
+      1870.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      8.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.5983333333333334
+    },
+    {
+     "file": "chb01_29.edf",
+     "seizures": [],
+     "threshold": 0.6902603747198751,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb01_42.edf",
+     "seizures": [],
+     "threshold": 0.5839762712470428,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb03": [
+    {
+     "file": "chb03_01.edf",
+     "seizures": [
+      [
+       362,
+       414
+      ]
+     ],
+     "threshold": 0.7063541061132124,
+     "alarms": [
+      367.0,
+      813.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_02.edf",
+     "seizures": [
+      [
+       731,
+       796
+      ]
+     ],
+     "threshold": 0.9947689750460245,
+     "alarms": [
+      744.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      13.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9625
+    },
+    {
+     "file": "chb03_03.edf",
+     "seizures": [
+      [
+       432,
+       501
+      ]
+     ],
+     "threshold": 0.9940584818137415,
+     "alarms": [
+      437.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9613888888888888
+    },
+    {
+     "file": "chb03_04.edf",
+     "seizures": [
+      [
+       2162,
+       2214
+      ]
+     ],
+     "threshold": 0.822204486993669,
+     "alarms": [
+      2167.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9661111111111111
+    },
+    {
+     "file": "chb03_12.edf",
+     "seizures": [],
+     "threshold": 0.8062908247254527,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_22.edf",
+     "seizures": [],
+     "threshold": 0.7985485888224955,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_24.edf",
+     "seizures": [],
+     "threshold": 0.8075067958897848,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_33.edf",
+     "seizures": [],
+     "threshold": 0.873997814598109,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb03_34.edf",
+     "seizures": [
+      [
+       1982,
+       2029
+      ]
+     ],
+     "threshold": 0.6279421824615519,
+     "alarms": [
+      1986.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9675
+    },
+    {
+     "file": "chb03_35.edf",
+     "seizures": [
+      [
+       2592,
+       2656
+      ]
+     ],
+     "threshold": 0.5950752577154637,
+     "alarms": [
+      2596.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9627777777777777
+    },
+    {
+     "file": "chb03_36.edf",
+     "seizures": [
+      [
+       1725,
+       1778
+      ]
+     ],
+     "threshold": 0.5893177423237271,
+     "alarms": [
+      1729.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9658333333333333
+    }
+   ],
+   "chb05": [
+    {
+     "file": "chb05_06.edf",
+     "seizures": [
+      [
+       417,
+       532
+      ]
+     ],
+     "threshold": 0.3619124968166946,
+     "alarms": [
+      426.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      9.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9486111111111111
+    },
+    {
+     "file": "chb05_13.edf",
+     "seizures": [
+      [
+       1086,
+       1196
+      ]
+     ],
+     "threshold": 0.2681484603818582,
+     "alarms": [
+      1088.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      2.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.95
+    },
+    {
+     "file": "chb05_16.edf",
+     "seizures": [
+      [
+       2317,
+       2413
+      ]
+     ],
+     "threshold": 0.47908265931367033,
+     "alarms": [
+      2325.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      8.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9538888888888889
+    },
+    {
+     "file": "chb05_17.edf",
+     "seizures": [
+      [
+       2451,
+       2571
+      ]
+     ],
+     "threshold": 0.5577122114377207,
+     "alarms": [
+      2456.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9472222222222222
+    },
+    {
+     "file": "chb05_20.edf",
+     "seizures": [],
+     "threshold": 0.8769147240620311,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_22.edf",
+     "seizures": [
+      [
+       2348,
+       2465
+      ]
+     ],
+     "threshold": 0.6642162933139824,
+     "alarms": [
+      2350.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      2.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9480555555555555
+    },
+    {
+     "file": "chb05_32.edf",
+     "seizures": [],
+     "threshold": 0.5836213185916033,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_34.edf",
+     "seizures": [],
+     "threshold": 0.39382994937248217,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb05_37.edf",
+     "seizures": [],
+     "threshold": 0.47548825068243933,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb08": [
+    {
+     "file": "chb08_02.edf",
+     "seizures": [
+      [
+       2670,
+       2841
+      ]
+     ],
+     "threshold": 0.7188059470564998,
+     "alarms": [
+      2675.0,
+      2736.0,
+      2806.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      5.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9330555555555555
+    },
+    {
+     "file": "chb08_03.edf",
+     "seizures": [],
+     "threshold": 0.8487144900540908,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_04.edf",
+     "seizures": [],
+     "threshold": 0.956395860784063,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_05.edf",
+     "seizures": [
+      [
+       2856,
+       3046
+      ]
+     ],
+     "threshold": 0.9518115329758872,
+     "alarms": [
+      2865.0,
+      2959.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      9.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9277777777777778
+    },
+    {
+     "file": "chb08_11.edf",
+     "seizures": [
+      [
+       2988,
+       3122
+      ]
+     ],
+     "threshold": 0.9531972191874618,
+     "alarms": [
+      2999.0,
+      3110.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      11.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9433333333333334
+    },
+    {
+     "file": "chb08_13.edf",
+     "seizures": [
+      [
+       2417,
+       2577
+      ]
+     ],
+     "threshold": 0.7872328574261314,
+     "alarms": [
+      2421.0,
+      2545.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      4.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9361111111111111
+    },
+    {
+     "file": "chb08_19.edf",
+     "seizures": [],
+     "threshold": 0.8584430951958435,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    },
+    {
+     "file": "chb08_21.edf",
+     "seizures": [
+      [
+       2083,
+       2347
+      ]
+     ],
+     "threshold": 0.8570242453670568,
+     "alarms": [
+      2094.0,
+      2234.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      11.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 0.9072222222222223
+    },
+    {
+     "file": "chb08_23.edf",
+     "seizures": [],
+     "threshold": 0.8558239780259224,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 1.0
+    }
+   ],
+   "chb10": [
+    {
+     "file": "chb10_01.edf",
+     "seizures": [],
+     "threshold": 0.5320717865484852,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0055555555555555
+    },
+    {
+     "file": "chb10_04.edf",
+     "seizures": [],
+     "threshold": 0.5333581464238091,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_12.edf",
+     "seizures": [
+      [
+       6313,
+       6348
+      ]
+     ],
+     "threshold": 0.400341624751678,
+     "alarms": [
+      6316.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9708333333333334
+    },
+    {
+     "file": "chb10_14.edf",
+     "seizures": [],
+     "threshold": 0.39531739630896245,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_19.edf",
+     "seizures": [],
+     "threshold": 0.39867325787908203,
+     "alarms": [],
+     "detected": [],
+     "latencies": [],
+     "false_alarms": 0,
+     "interictal_hours": 2.0
+    },
+    {
+     "file": "chb10_20.edf",
+     "seizures": [
+      [
+       6888,
+       6958
+      ]
+     ],
+     "threshold": 0.39437125695950814,
+     "alarms": [
+      4452.0,
+      6891.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 1,
+     "interictal_hours": 1.9644444444444444
+    },
+    {
+     "file": "chb10_27.edf",
+     "seizures": [
+      [
+       2382,
+       2447
+      ]
+     ],
+     "threshold": 0.39201757931334213,
+     "alarms": [
+      2382.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      0.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9675
+    },
+    {
+     "file": "chb10_30.edf",
+     "seizures": [
+      [
+       3021,
+       3079
+      ]
+     ],
+     "threshold": 0.3928011179089282,
+     "alarms": [
+      3024.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9680555555555554
+    },
+    {
+     "file": "chb10_31.edf",
+     "seizures": [
+      [
+       3801,
+       3877
+      ]
+     ],
+     "threshold": 0.4008465342400846,
+     "alarms": [
+      3804.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9652777777777777
+    },
+    {
+     "file": "chb10_38.edf",
+     "seizures": [
+      [
+       4618,
+       4707
+      ]
+     ],
+     "threshold": 0.4177116919568127,
+     "alarms": [
+      4621.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      3.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9558333333333333
+    },
+    {
+     "file": "chb10_89.edf",
+     "seizures": [
+      [
+       1383,
+       1437
+      ]
+     ],
+     "threshold": 0.5373533303949418,
+     "alarms": [
+      1385.0
+     ],
+     "detected": [
+      true
+     ],
+     "latencies": [
+      2.0
+     ],
+     "false_alarms": 0,
+     "interictal_hours": 1.9655555555555555
+    }
+   ]
+  }
+ }
+}

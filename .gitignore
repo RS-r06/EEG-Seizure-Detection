@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Raw EEG (2.5 GB) and cached features: run.py downloads and rebuilds them.
+data/raw/
+data/features/
+data/detector_outputs.pkl

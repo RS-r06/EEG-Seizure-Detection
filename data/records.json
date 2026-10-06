@@ -1,0 +1,371 @@
+{
+ "chb01": [
+  {
+   "file": "chb01_03.edf",
+   "seizures": [
+    [
+     2996,
+     3036
+    ]
+   ]
+  },
+  {
+   "file": "chb01_04.edf",
+   "seizures": [
+    [
+     1467,
+     1494
+    ]
+   ]
+  },
+  {
+   "file": "chb01_09.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb01_10.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb01_15.edf",
+   "seizures": [
+    [
+     1732,
+     1772
+    ]
+   ]
+  },
+  {
+   "file": "chb01_16.edf",
+   "seizures": [
+    [
+     1015,
+     1066
+    ]
+   ]
+  },
+  {
+   "file": "chb01_18.edf",
+   "seizures": [
+    [
+     1720,
+     1810
+    ]
+   ]
+  },
+  {
+   "file": "chb01_21.edf",
+   "seizures": [
+    [
+     327,
+     420
+    ]
+   ]
+  },
+  {
+   "file": "chb01_26.edf",
+   "seizures": [
+    [
+     1862,
+     1963
+    ]
+   ]
+  },
+  {
+   "file": "chb01_29.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb01_42.edf",
+   "seizures": []
+  }
+ ],
+ "chb03": [
+  {
+   "file": "chb03_01.edf",
+   "seizures": [
+    [
+     362,
+     414
+    ]
+   ]
+  },
+  {
+   "file": "chb03_02.edf",
+   "seizures": [
+    [
+     731,
+     796
+    ]
+   ]
+  },
+  {
+   "file": "chb03_03.edf",
+   "seizures": [
+    [
+     432,
+     501
+    ]
+   ]
+  },
+  {
+   "file": "chb03_04.edf",
+   "seizures": [
+    [
+     2162,
+     2214
+    ]
+   ]
+  },
+  {
+   "file": "chb03_12.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb03_22.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb03_24.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb03_33.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb03_34.edf",
+   "seizures": [
+    [
+     1982,
+     2029
+    ]
+   ]
+  },
+  {
+   "file": "chb03_35.edf",
+   "seizures": [
+    [
+     2592,
+     2656
+    ]
+   ]
+  },
+  {
+   "file": "chb03_36.edf",
+   "seizures": [
+    [
+     1725,
+     1778
+    ]
+   ]
+  }
+ ],
+ "chb05": [
+  {
+   "file": "chb05_06.edf",
+   "seizures": [
+    [
+     417,
+     532
+    ]
+   ]
+  },
+  {
+   "file": "chb05_13.edf",
+   "seizures": [
+    [
+     1086,
+     1196
+    ]
+   ]
+  },
+  {
+   "file": "chb05_16.edf",
+   "seizures": [
+    [
+     2317,
+     2413
+    ]
+   ]
+  },
+  {
+   "file": "chb05_17.edf",
+   "seizures": [
+    [
+     2451,
+     2571
+    ]
+   ]
+  },
+  {
+   "file": "chb05_20.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb05_22.edf",
+   "seizures": [
+    [
+     2348,
+     2465
+    ]
+   ]
+  },
+  {
+   "file": "chb05_32.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb05_34.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb05_37.edf",
+   "seizures": []
+  }
+ ],
+ "chb08": [
+  {
+   "file": "chb08_02.edf",
+   "seizures": [
+    [
+     2670,
+     2841
+    ]
+   ]
+  },
+  {
+   "file": "chb08_03.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb08_04.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb08_05.edf",
+   "seizures": [
+    [
+     2856,
+     3046
+    ]
+   ]
+  },
+  {
+   "file": "chb08_11.edf",
+   "seizures": [
+    [
+     2988,
+     3122
+    ]
+   ]
+  },
+  {
+   "file": "chb08_13.edf",
+   "seizures": [
+    [
+     2417,
+     2577
+    ]
+   ]
+  },
+  {
+   "file": "chb08_19.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb08_21.edf",
+   "seizures": [
+    [
+     2083,
+     2347
+    ]
+   ]
+  },
+  {
+   "file": "chb08_23.edf",
+   "seizures": []
+  }
+ ],
+ "chb10": [
+  {
+   "file": "chb10_01.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb10_04.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb10_12.edf",
+   "seizures": [
+    [
+     6313,
+     6348
+    ]
+   ]
+  },
+  {
+   "file": "chb10_14.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb10_19.edf",
+   "seizures": []
+  },
+  {
+   "file": "chb10_20.edf",
+   "seizures": [
+    [
+     6888,
+     6958
+    ]
+   ]
+  },
+  {
+   "file": "chb10_27.edf",
+   "seizures": [
+    [
+     2382,
+     2447
+    ]
+   ]
+  },
+  {
+   "file": "chb10_30.edf",
+   "seizures": [
+    [
+     3021,
+     3079
+    ]
+   ]
+  },
+  {
+   "file": "chb10_31.edf",
+   "seizures": [
+    [
+     3801,
+     3877
+    ]
+   ]
+  },
+  {
+   "file": "chb10_38.edf",
+   "seizures": [
+    [
+     4618,
+     4707
+    ]
+   ]
+  },
+  {
+   "file": "chb10_89.edf",
+   "seizures": [
+    [
+     1383,
+     1437
+    ]
+   ]
+  }
+ ]
+}

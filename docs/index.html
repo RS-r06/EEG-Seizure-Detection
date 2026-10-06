@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EEG Seizure Detector</title>
+    <meta name="description" content="Watch a seizure detector run on real scalp EEG from the CHB-MIT database, with the doctors' markings and the moment the alarm fired." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>EEG Seizure Detector</h1>
+      <p>Real scalp EEG from children with epilepsy (CHB-MIT, PhysioNet). The orange band is the
+      seizure as the doctors marked it. The red line is when the detector raised its alarm. The
+      detector never saw these recordings while it was trained.</p>
+    </header>
+
+    <main>
+      <div class="controls">
+        <label>Patient
+          <select id="patient"></select>
+        </label>
+        <button id="play" type="button">Play</button>
+        <div class="rate" role="group" aria-label="Playback speed">
+          <button type="button" data-rate="1" aria-pressed="true">1x</button>
+          <button type="button" data-rate="2" aria-pressed="false">2x</button>
+          <button type="button" data-rate="5" aria-pressed="false">5x</button>
+        </div>
+        <button id="jump" type="button">Jump to onset</button>
+        <span id="status" class="status" role="status" aria-live="polite"></span>
+      </div>
+
+      <canvas id="eeg" aria-label="EEG traces"></canvas>
+      <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Position in the recording" />
+      <canvas id="score" aria-label="Detector score over the whole excerpt"></canvas>
+
+      <p class="note">Each page shows 10 seconds, the usual width on an EEG review screen. Traces
+      are the 18 channels of the standard bipolar montage, filtered 0.5 to 40 Hz. Below: the
+      detector's score for the whole excerpt, its alarm threshold (dashed) and the current
+      position. This is a learning project, not a medical device.</p>
+    </main>
+
+    <footer>
+      <a href="https://github.com/RS-r06/EEG-Seizure-Detection">Code, method and results on GitHub</a>.
+      Data: CHB-MIT Scalp EEG Database, PhysioNet, Open Data Commons Attribution licence.
+    </footer>
+    <script src="viewer.js"></script>
+  </body>
+</html>
