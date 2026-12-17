@@ -172,13 +172,6 @@ one.
 - The pictures and the viewer show the first seizure of each patient. All
   numbers use every seizure.
 
-## What I learned
-
-[FILL IN: two or three sentences in your own words, once you have worked
-through the code. For example: why the threshold is chosen inside the
-training data, why the bootstrap resamples recordings and not windows, or
-what the surrogate test proves.]
-
 ## Project layout
 
 ```
